@@ -10,6 +10,13 @@ This repository contains source code to accompany the book *Classic Computer Sci
 ## Versioning and Packages
 The source code in this repository requires Python 3.7 and installation of the [typing_extensions](https://github.com/python/typing/tree/master/typing_extensions) package. Due to its extensive use of Python 3.7 features (data classes, advanced type hints, etc.), most of the source code will not work with earlier versions of Python. You can install the `typing_extensions` package with `pip3 install typing_extensions` or `pip install typing_extensions` depending on your Python/pip setup.
 
+Play Chapter 8's tic-tac-toe AI game. Enter a free square from `0` to `8`
+(row by row, from top left to bottom right) to play against the computer.
+
+Run it now, within your browser:
+
+[![Run tic-tac-toe AI on env.now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/davecom/ClassicComputerScienceProblemsInPython?entrypoint=Chapter8/tictactoe_ai.py)
+
 ## Questions about the Book
 You can find general questions and descriptive information about the book on the [Classic Computer Science Problems](https://classicproblems.com/) website. Also, feel free to reach out to me on Twitter, [@davekopec](https://twitter.com/davekopec). If you think you found an error in the source code, please open an issue up here on GitHub.
 
